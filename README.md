@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I'm a 3rd-year Computer Science student who is steadily learning and improving my skills in programming and technology. I'm passionate about exploring new concepts, building projects, and gaining practical experience as I continue my journey in Computer Science.
+
+🎓 Education
+
+**Bachelor of Science in Computer Science
+University of Saint Louis Tuguegarao**
+
+
+
 <!--
 **Marwinnnn/Marwinnnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
